@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIR ATELIER — Премиальный магазин одежды и обуви</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#hero" class="logo">NOIR ATELIER</a>
+            <nav class="nav" id="navMenu">
+                <a href="#about" class="nav-link">О бренде</a>
+                <a href="#catalog" class="nav-link">Каталог</a>
+                <a href="#sneakers" class="nav-link">Кроссовки & Обувь</a>
+                <a href="#lookbook" class="nav-link">Лукбук</a>
+                <a href="#stylist" class="nav-link">AI-Стилист</a>
+                <a href="#reviews" class="nav-link">Отзывы</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" id="openCartBtn" aria-label="Корзина">
+                    Корзина (<span id="cartCount">0</span>)
+                </button>
+                <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Главный экран (Hero с фоновым изображением) -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge">КОЛЛЕКЦИЯ 2026 // ОСЕНЬ-ЗИМА</span>
+            <h1 class="hero-title">Архитектура силуэта.<br>Премиальный стиль и обувь.</h1>
+            <p class="hero-desc">
+                Лимитированная коллекция дизайнерской одежды, эксклюзивного трикотажа и технологичных кроссовок ручной работы.
+            </p>
+            <div class="hero-btns">
+                <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+                <a href="#sneakers" class="btn btn-outline">Выбрать кроссовки</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. О бренде (с фото) -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">01. Философия и пространство</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Вне времени и трендов</h3>
+                    <p>
+                        NOIR ATELIER объединяет строгую эстетику минимализма и передовой уличный стиль. Мы используем натуральные ткани из Италии и Японии, а также создаем лимитированные линейки комфортной обуви.
+                    </p>
+                    <div class="brand-stats">
+                        <div>
+                            <strong>100%</strong>
+                            <span>Премиум ткани</span>
+                        </div>
+                        <div>
+                            <strong>48 ч</strong>
+                            <span>Доставка с примеркой</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1000&auto=format&fit=crop" alt="Интерьер шоурума Noir Atelier" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Основной каталог одежды -->
+    <section id="catalog" class="section dark-alt">
+        <div class="container">
+            <h2 class="section-title">02. Каталог одежды</h2>
+            <p class="section-subtitle">Выберите модель для просмотра деталей, выбора размера и заказа.</p>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все вещи</button>
+                <button class="filter-btn" data-filter="outerwear">Верхняя одежда</button>
+                <button class="filter-btn" data-filter="knitwear">Трикотаж</button>
+                <button class="filter-btn" data-filter="trousers">Брюки</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- 4. Новый раздел: Кроссовки и обувь -->
+    <section id="sneakers" class="section">
+        <div class="container">
+            <h2 class="section-title">03. Премиальные кроссовки и обувь</h2>
+            <p class="section-subtitle">Современные силуэты, натуральная кожа и максимальный комфорт в каждом шаге.</p>
+
+            <div class="products-grid" id="sneakersGrid"></div>
+        </div>
+    </section>
+
+    <!-- 5. Лукбук с фото -->
+    <section id="lookbook" class="section dark-alt">
+        <div class="container">
+            <h2 class="section-title">04. Дизайнерский лукбук</h2>
+            <p class="section-subtitle">Готовые образы сезона от ведущих стилистов.</p>
+            
+            <div class="lookbook-grid">
+                <div class="lookbook-item">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop" alt="Лукбук Noir Atelier" class="lookbook-img">
+                    <div class="lookbook-caption">
+                        <span>Капсула Urban Classic</span>
+                        <h4>Пальто + Кроссовки ручной работы</h4>
+                    </div>
+                </div>
+                <div class="lookbook-info-card">
+                    <h3>Индивидуальный сервис</h3>
+                    <p>
+                        Каждое изделие сопровождается паспортом качества. Переключите режим освещения витрины, чтобы оценить оттенки тканей при разном свете.
+                    </p>
+                    <button class="btn btn-accent" id="themeToggleBtn">✨ Переключить свет витрины</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. AI-Стилист (Тест) -->
+    <section id="stylist" class="section">
+        <div class="container">
+            <h2 class="section-title">05. Персональный подбор образа</h2>
+            <div class="stylist-box" id="stylistBox">
+                <div class="stylist-header">
+                    <span>AI-СТИЛИСТ NOIR ATELIER</span>
+                    <span id="stepCounter">Шаг 1 из 3</span>
+                </div>
+                <div id="stylistBody"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Отзывы -->
+    <section id="reviews" class="section dark-alt">
+        <div class="container">
+            <h2 class="section-title">06. Впечатления клиентов</h2>
+            <div class="review-box">
+                <blockquote class="review-text" id="reviewText"></blockquote>
+                <p class="review-author" id="reviewAuthor"></p>
+                <div class="review-controls">
+                    <button class="btn btn-outline" id="prevReview">← Назад</button>
+                    <button class="btn btn-outline" id="nextReview">Вперед →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="logo">NOIR ATELIER</div>
+                <p class="footer-note">Премиальная одежда и обувь с безупречной посадкой.</p>
+            </div>
+            <div class="footer-links">
+                <span>Алматы, пр. Достык, 89</span>
+                <span>Ежедневно с 10:00 до 22:00</span>
+                <span>Телефон: +7 (727) 300-20-26</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно товара -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeProductModal">&times;</button>
+            <div id="productModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Корзина -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Ваша корзина</h3>
+            <button class="modal-close" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Итого:</span>
+                <strong id="cartTotal">0 ₸</strong>
+            </div>
+            <button class="btn btn-primary full-width" id="checkoutBtn">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">Все вещи (12)</button>
+    <button class="filter-btn" data-filter="outerwear">Верхняя одежда</button>
+    <button class="filter-btn" data-filter="knitwear">Трикотаж и худи</button>
+    <button class="filter-btn" data-filter="trousers">Брюки и джинсы</button>
+    <button class="filter-btn" data-filter="accessories">Аксессуары</button>
+</div>
